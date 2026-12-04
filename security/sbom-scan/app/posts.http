@@ -1,0 +1,20 @@
+### 작성
+POST http://localhost:8080/posts
+Content-Type: application/json
+
+{"title": "hello", "content": "world"}
+
+### 목록
+GET http://localhost:8080/posts
+
+### 단건
+GET http://localhost:8080/posts/1
+
+### 수정
+PUT http://localhost:8080/posts/1
+Content-Type: application/json
+
+{"title": "hello2", "content": "world2"}
+
+### 삭제
+DELETE http://localhost:8080/posts/1
